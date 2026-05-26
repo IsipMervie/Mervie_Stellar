@@ -81,3 +81,8 @@ Check versions:
 rustc --version
 soroban --version
 
+<img width="1908" height="1021" alt="Screenshot 2026-05-26 121105" src="https://github.com/user-attachments/assets/c528e965-d73e-4227-a05a-a3fcc7aad148" />
+
+
+
+
