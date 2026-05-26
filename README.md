@@ -1,3 +1,4 @@
+<img width="1908" height="1021" alt="Screenshot 2026-05-26 121105" src="https://github.com/user-attachments/assets/4a5f821e-8ab8-4115-b9e5-625b08fa080e" />
 # MelinPay
 
 A Stellar-powered water delivery payment system for Melinroe Water Station in Colgante, Pampanga that enables instant, transparent, and dispute-free payments for daily water deliveries using USDC on the Stellar network via Soroban smart contracts.
@@ -80,8 +81,6 @@ Check versions:
 ```bash
 rustc --version
 soroban --version
-
-<img width="1908" height="1021" alt="Screenshot 2026-05-26 121105" src="https://github.com/user-attachments/assets/c528e965-d73e-4227-a05a-a3fcc7aad148" />
 
 
 
